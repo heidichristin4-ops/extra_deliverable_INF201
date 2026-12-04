@@ -1,0 +1,4 @@
+* 340ea1f - Heidi Christin Elvenes, 4 minutes ago : Update INF201 extra deliverable
+* b681b2b - Heidi Christin Elvenes, 50 minutes ago : Add low-pass filtering and RMSE
+* 88efe1a - Heidi Christin Elvenes, 2 hours ago : Add INF201 extra deliverable
+* 6eb9b8c - heidichristin4-ops, 2 hours ago : Initial commit
